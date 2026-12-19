@@ -58,13 +58,25 @@ The JSON store contains private business records. Stop the application before ma
 
 ## Tests
 
-Run the full suite from the project root:
+Run the complete automated test suite from the project root:
 
-```powershell
-node --test
+```bash
+npm test
 ```
 
-Run the invoice regression test directly with `node test/invoice.test.js`. Check changed JavaScript syntax with `node --check path\to\file.js`. The `npm test` script is still a placeholder and exits with an error; use `node --test` until that script is configured.
+The test suite uses Node.js's built-in `node:test` and `assert` modules.
+
+To run the invoice regression test directly:
+
+```bash
+node test/invoice.test.js
+```
+
+To check JavaScript syntax:
+
+```bash
+node --check path\to\file.js
+```
 
 ## Limitations and future work
 
